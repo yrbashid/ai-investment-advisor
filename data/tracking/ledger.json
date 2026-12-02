@@ -178,5 +178,59 @@
     "entry_price": 77854.81,
     "category": "Crypto",
     "conviction": "Low"
+  },
+  {
+    "month": "2026-12",
+    "entry_date": "2026-12-02",
+    "ticker": "VOO",
+    "amount": 300,
+    "entry_price": 679.33,
+    "category": "Core",
+    "conviction": "High"
+  },
+  {
+    "month": "2026-12",
+    "entry_date": "2026-12-02",
+    "ticker": "XLV",
+    "amount": 180,
+    "entry_price": 180.79,
+    "category": "Growth",
+    "conviction": "High"
+  },
+  {
+    "month": "2026-12",
+    "entry_date": "2026-12-02",
+    "ticker": "XLE",
+    "amount": 150,
+    "entry_price": 63.09,
+    "category": "Tactical",
+    "conviction": "Medium"
+  },
+  {
+    "month": "2026-12",
+    "entry_date": "2026-12-02",
+    "ticker": "ABBV",
+    "amount": 150,
+    "entry_price": 284.83,
+    "category": "Alpha",
+    "conviction": "High"
+  },
+  {
+    "month": "2026-12",
+    "entry_date": "2026-12-02",
+    "ticker": "NVDA",
+    "amount": 120,
+    "entry_price": 156.67,
+    "category": "Growth",
+    "conviction": "Medium"
+  },
+  {
+    "month": "2026-12",
+    "entry_date": "2026-12-02",
+    "ticker": "XLP",
+    "amount": 100,
+    "entry_price": 90.52,
+    "category": "Hedge",
+    "conviction": "Medium"
   }
 ]
