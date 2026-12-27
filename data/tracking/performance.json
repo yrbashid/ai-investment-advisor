@@ -8,10 +8,10 @@
       "entry_price": 688.63,
       "category": "Core",
       "conviction": "High",
-      "current_price": 670.7,
-      "return_pct": -2.6,
-      "benchmark_pct": -1.9,
-      "alpha": -0.7
+      "current_price": 680.68,
+      "return_pct": -1.15,
+      "benchmark_pct": -0.17,
+      "alpha": -0.98
     },
     {
       "month": "2026-07",
@@ -21,10 +21,10 @@
       "entry_price": 729.51,
       "category": "Growth",
       "conviction": "High",
-      "current_price": 677.9,
-      "return_pct": -7.07,
-      "benchmark_pct": -1.9,
-      "alpha": -5.17
+      "current_price": 680.84,
+      "return_pct": -6.67,
+      "benchmark_pct": -0.17,
+      "alpha": -6.5
     },
     {
       "month": "2026-07",
@@ -34,10 +34,10 @@
       "entry_price": 197.17,
       "category": "Alpha",
       "conviction": "Medium",
-      "current_price": 141.22,
-      "return_pct": -28.38,
-      "benchmark_pct": -1.9,
-      "alpha": -26.48
+      "current_price": 141.83,
+      "return_pct": -28.07,
+      "benchmark_pct": -0.17,
+      "alpha": -27.9
     },
     {
       "month": "2026-07",
@@ -47,10 +47,10 @@
       "entry_price": 159.71,
       "category": "Tactical",
       "conviction": "Medium",
-      "current_price": 178.04,
-      "return_pct": 11.48,
-      "benchmark_pct": -1.9,
-      "alpha": 13.38
+      "current_price": 181.48,
+      "return_pct": 13.63,
+      "benchmark_pct": -0.17,
+      "alpha": 13.8
     },
     {
       "month": "2026-07",
@@ -60,10 +60,10 @@
       "entry_price": 359.07,
       "category": "Growth",
       "conviction": "Medium",
-      "current_price": 282.49,
-      "return_pct": -21.33,
-      "benchmark_pct": -1.9,
-      "alpha": -19.43
+      "current_price": 292.91,
+      "return_pct": -18.43,
+      "benchmark_pct": -0.17,
+      "alpha": -18.26
     },
     {
       "month": "2026-09",
@@ -73,10 +73,10 @@
       "entry_price": 700.45,
       "category": "Core",
       "conviction": "High",
-      "current_price": 670.7,
-      "return_pct": -4.25,
-      "benchmark_pct": -3.97,
-      "alpha": -0.28
+      "current_price": 680.68,
+      "return_pct": -2.82,
+      "benchmark_pct": -2.27,
+      "alpha": -0.55
     },
     {
       "month": "2026-09",
@@ -86,10 +86,10 @@
       "entry_price": 218.31,
       "category": "Growth",
       "conviction": "High",
-      "current_price": 141.22,
-      "return_pct": -35.31,
-      "benchmark_pct": -3.97,
-      "alpha": -31.34
+      "current_price": 141.83,
+      "return_pct": -35.03,
+      "benchmark_pct": -2.27,
+      "alpha": -32.76
     },
     {
       "month": "2026-09",
@@ -99,10 +99,10 @@
       "entry_price": 335.41,
       "category": "Growth",
       "conviction": "Medium",
-      "current_price": 282.49,
-      "return_pct": -15.78,
-      "benchmark_pct": -3.97,
-      "alpha": -11.81
+      "current_price": 292.91,
+      "return_pct": -12.67,
+      "benchmark_pct": -2.27,
+      "alpha": -10.4
     },
     {
       "month": "2026-09",
@@ -112,10 +112,10 @@
       "entry_price": 171.46,
       "category": "Tactical",
       "conviction": "Medium",
-      "current_price": 178.04,
-      "return_pct": 3.84,
-      "benchmark_pct": -3.97,
-      "alpha": 7.81
+      "current_price": 181.48,
+      "return_pct": 5.84,
+      "benchmark_pct": -2.27,
+      "alpha": 8.11
     },
     {
       "month": "2026-09",
@@ -125,10 +125,10 @@
       "entry_price": 64.66,
       "category": "Tactical",
       "conviction": "Medium",
-      "current_price": 60.05,
-      "return_pct": -7.13,
-      "benchmark_pct": -3.97,
-      "alpha": -3.16
+      "current_price": 62.08,
+      "return_pct": -3.99,
+      "benchmark_pct": -2.27,
+      "alpha": -1.72
     },
     {
       "month": "2026-10",
@@ -138,10 +138,10 @@
       "entry_price": 702.67,
       "category": "Core",
       "conviction": "High",
-      "current_price": 670.7,
-      "return_pct": -4.55,
-      "benchmark_pct": -4.48,
-      "alpha": -0.07
+      "current_price": 680.68,
+      "return_pct": -3.13,
+      "benchmark_pct": -2.79,
+      "alpha": -0.34
     },
     {
       "month": "2026-10",
@@ -151,10 +151,10 @@
       "entry_price": 231.63,
       "category": "Growth",
       "conviction": "High",
-      "current_price": 141.22,
-      "return_pct": -39.03,
-      "benchmark_pct": -4.48,
-      "alpha": -34.55
+      "current_price": 141.83,
+      "return_pct": -38.77,
+      "benchmark_pct": -2.79,
+      "alpha": -35.98
     },
     {
       "month": "2026-10",
@@ -164,10 +164,10 @@
       "entry_price": 62.6,
       "category": "Tactical",
       "conviction": "Medium",
-      "current_price": 60.05,
-      "return_pct": -4.07,
-      "benchmark_pct": -4.48,
-      "alpha": 0.41
+      "current_price": 62.08,
+      "return_pct": -0.83,
+      "benchmark_pct": -2.79,
+      "alpha": 1.96
     },
     {
       "month": "2026-10",
@@ -177,10 +177,10 @@
       "entry_price": 339.09,
       "category": "Growth",
       "conviction": "Medium",
-      "current_price": 282.49,
-      "return_pct": -16.69,
-      "benchmark_pct": -4.48,
-      "alpha": -12.21
+      "current_price": 292.91,
+      "return_pct": -13.62,
+      "benchmark_pct": -2.79,
+      "alpha": -10.83
     },
     {
       "month": "2026-10",
@@ -190,10 +190,10 @@
       "entry_price": 166.63,
       "category": "Hedge",
       "conviction": "Medium",
-      "current_price": 178.04,
-      "return_pct": 6.85,
-      "benchmark_pct": -4.48,
-      "alpha": 11.33
+      "current_price": 181.48,
+      "return_pct": 8.91,
+      "benchmark_pct": -2.79,
+      "alpha": 11.7
     },
     {
       "month": "2026-11",
@@ -203,10 +203,10 @@
       "entry_price": 371.57,
       "category": "Core",
       "conviction": "High",
-      "current_price": 359.8,
-      "return_pct": -3.17,
-      "benchmark_pct": -3.43,
-      "alpha": 0.26
+      "current_price": 364.72,
+      "return_pct": -1.84,
+      "benchmark_pct": -1.73,
+      "alpha": -0.11
     },
     {
       "month": "2026-11",
@@ -216,10 +216,10 @@
       "entry_price": 294.89,
       "category": "Quality",
       "conviction": "High",
-      "current_price": 285.17,
-      "return_pct": -3.3,
-      "benchmark_pct": -3.43,
-      "alpha": 0.13
+      "current_price": 292.62,
+      "return_pct": -0.77,
+      "benchmark_pct": -1.73,
+      "alpha": 0.96
     },
     {
       "month": "2026-11",
@@ -229,10 +229,10 @@
       "entry_price": 184.87,
       "category": "Growth",
       "conviction": "Medium",
-      "current_price": 178.04,
-      "return_pct": -3.69,
-      "benchmark_pct": -3.43,
-      "alpha": -0.26
+      "current_price": 181.48,
+      "return_pct": -1.83,
+      "benchmark_pct": -1.73,
+      "alpha": -0.1
     },
     {
       "month": "2026-11",
@@ -242,10 +242,10 @@
       "entry_price": 70.02,
       "category": "Tactical",
       "conviction": "Medium",
-      "current_price": 60.05,
-      "return_pct": -14.24,
-      "benchmark_pct": -3.43,
-      "alpha": -10.81
+      "current_price": 62.08,
+      "return_pct": -11.34,
+      "benchmark_pct": -1.73,
+      "alpha": -9.61
     },
     {
       "month": "2026-11",
@@ -255,10 +255,10 @@
       "entry_price": 77854.81,
       "category": "Crypto",
       "conviction": "Low",
-      "current_price": 46774.5,
-      "return_pct": -39.92,
-      "benchmark_pct": -3.43,
-      "alpha": -36.49
+      "current_price": 50230.2,
+      "return_pct": -35.48,
+      "benchmark_pct": -1.73,
+      "alpha": -33.75
     },
     {
       "month": "2026-12",
@@ -268,10 +268,10 @@
       "entry_price": 679.33,
       "category": "Core",
       "conviction": "High",
-      "current_price": 670.7,
-      "return_pct": -1.27,
-      "benchmark_pct": -1.23,
-      "alpha": -0.04
+      "current_price": 680.68,
+      "return_pct": 0.2,
+      "benchmark_pct": 0.51,
+      "alpha": -0.31
     },
     {
       "month": "2026-12",
@@ -281,10 +281,10 @@
       "entry_price": 180.79,
       "category": "Growth",
       "conviction": "High",
-      "current_price": 178.04,
-      "return_pct": -1.52,
-      "benchmark_pct": -1.23,
-      "alpha": -0.29
+      "current_price": 181.48,
+      "return_pct": 0.38,
+      "benchmark_pct": 0.51,
+      "alpha": -0.13
     },
     {
       "month": "2026-12",
@@ -294,10 +294,10 @@
       "entry_price": 63.09,
       "category": "Tactical",
       "conviction": "Medium",
-      "current_price": 60.05,
-      "return_pct": -4.82,
-      "benchmark_pct": -1.23,
-      "alpha": -3.59
+      "current_price": 62.08,
+      "return_pct": -1.6,
+      "benchmark_pct": 0.51,
+      "alpha": -2.11
     },
     {
       "month": "2026-12",
@@ -307,10 +307,10 @@
       "entry_price": 284.83,
       "category": "Alpha",
       "conviction": "High",
-      "current_price": 285.17,
-      "return_pct": 0.12,
-      "benchmark_pct": -1.23,
-      "alpha": 1.35
+      "current_price": 292.62,
+      "return_pct": 2.73,
+      "benchmark_pct": 0.51,
+      "alpha": 2.22
     },
     {
       "month": "2026-12",
@@ -320,10 +320,10 @@
       "entry_price": 156.67,
       "category": "Growth",
       "conviction": "Medium",
-      "current_price": 141.22,
-      "return_pct": -9.86,
-      "benchmark_pct": -1.23,
-      "alpha": -8.63
+      "current_price": 141.83,
+      "return_pct": -9.47,
+      "benchmark_pct": 0.51,
+      "alpha": -9.98
     },
     {
       "month": "2026-12",
@@ -333,10 +333,10 @@
       "entry_price": 90.52,
       "category": "Hedge",
       "conviction": "Medium",
-      "current_price": 89.14,
-      "return_pct": -1.52,
-      "benchmark_pct": -1.23,
-      "alpha": -0.29
+      "current_price": 89.01,
+      "return_pct": -1.67,
+      "benchmark_pct": 0.51,
+      "alpha": -2.18
     }
   ],
   "by_month": [
@@ -345,52 +345,52 @@
       "entry_date": "2026-07-01",
       "invested": 1000,
       "positions": 5,
-      "return_pct": -7.99,
-      "benchmark_pct": -1.9,
-      "alpha": -6.09
+      "return_pct": -6.56,
+      "benchmark_pct": -0.17,
+      "alpha": -6.39
     },
     {
       "month": "2026-09",
       "entry_date": "2026-09-01",
       "invested": 1000,
       "positions": 5,
-      "return_pct": -11.31,
-      "benchmark_pct": -3.97,
-      "alpha": -7.34
+      "return_pct": -9.47,
+      "benchmark_pct": -2.27,
+      "alpha": -7.2
     },
     {
       "month": "2026-10",
       "entry_date": "2026-10-01",
       "invested": 1000,
       "positions": 5,
-      "return_pct": -11.48,
-      "benchmark_pct": -4.48,
-      "alpha": -7.0
+      "return_pct": -9.68,
+      "benchmark_pct": -2.79,
+      "alpha": -6.89
     },
     {
       "month": "2026-11",
       "entry_date": "2026-11-01",
       "invested": 1000,
       "positions": 5,
-      "return_pct": -9.84,
-      "benchmark_pct": -3.43,
-      "alpha": -6.41
+      "return_pct": -7.5,
+      "benchmark_pct": -1.73,
+      "alpha": -5.77
     },
     {
       "month": "2026-12",
       "entry_date": "2026-12-02",
       "invested": 1000,
       "positions": 6,
-      "return_pct": -2.69,
-      "benchmark_pct": -1.23,
-      "alpha": -1.46
+      "return_pct": -1.01,
+      "benchmark_pct": 0.51,
+      "alpha": -1.52
     }
   ],
   "overall": {
     "invested": 5000,
     "positions": 26,
-    "return_pct": -8.66,
-    "benchmark_pct": -3.0,
-    "alpha": -5.66
+    "return_pct": -6.84,
+    "benchmark_pct": -1.29,
+    "alpha": -5.55
   }
 }
