@@ -232,5 +232,50 @@
     "entry_price": 90.52,
     "category": "Hedge",
     "conviction": "Medium"
+  },
+  {
+    "month": "2027-01",
+    "entry_date": "2027-01-01",
+    "ticker": "VOO",
+    "amount": 300,
+    "entry_price": 665.01,
+    "category": "Core",
+    "conviction": "High"
+  },
+  {
+    "month": "2027-01",
+    "entry_date": "2027-01-01",
+    "ticker": "ABBV",
+    "amount": 200,
+    "entry_price": 290.78,
+    "category": "Growth",
+    "conviction": "High"
+  },
+  {
+    "month": "2027-01",
+    "entry_date": "2027-01-01",
+    "ticker": "XLE",
+    "amount": 180,
+    "entry_price": 62.74,
+    "category": "Tactical",
+    "conviction": "Medium"
+  },
+  {
+    "month": "2027-01",
+    "entry_date": "2027-01-01",
+    "ticker": "AVGO",
+    "amount": 170,
+    "entry_price": 386.85,
+    "category": "Growth",
+    "conviction": "Medium"
+  },
+  {
+    "month": "2027-01",
+    "entry_date": "2027-01-01",
+    "ticker": "XLP",
+    "amount": 150,
+    "entry_price": 87.88,
+    "category": "Hedge",
+    "conviction": "Medium"
   }
 ]
